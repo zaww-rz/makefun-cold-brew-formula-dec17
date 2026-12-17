@@ -1,0 +1,6 @@
+make.fun bounty u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f:
+"The 3-Minute Barista Cold Brew Concentrate Formula" ($2 pool, Top 10, free entry).
+Write one cold brew concentrate recipe, at most 180 characters, to /output/entry.txt:
+exact grams of coffee and water, grind cue, steep time, dilution ratio, and one
+pro secret against bitterness. Judged pairwise by a specialty-roaster brief on
+ratio precision, repeatability, flavor balance, and crystal-clear steps.
